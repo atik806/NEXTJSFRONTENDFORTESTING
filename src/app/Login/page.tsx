@@ -43,11 +43,13 @@ export default function LoginPage() {
     localStorage.setItem("access_token", data.access_token);
     localStorage.setItem("user", JSON.stringify(data.user));
 
-    if(data.user.role === "admin") {
+    if (data.user.role.toUpperCase() === "ADMIN") {
         router.push("/Admin/admin_dashboard");
     }
-    else{
-      setError("You are not authorized to access this page");
+    else if (data.user.role.toUpperCase() === "USER") {
+      router.push("/User");
+    } else {
+      setError("You are not authorized to access this page.");
     }
 
 
