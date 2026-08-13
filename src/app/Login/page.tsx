@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
+import Link from "next/link";
 
 
 
@@ -213,12 +214,12 @@ export default function LoginPage() {
           {/* Register */}
           <p className="mt-7 text-center text-sm text-gray-500">
             Don't have an account?{" "}
-            <button
-              type="button"
-              className="font-semibold text-black hover:underline"
+            <Link
+              href="/CreateAccount"
+              className="font-semibold text-black transition hover:text-gray-600 hover:underline"
             >
-              Create an account
-            </button>
+              Sign up
+            </Link>
           </p>
         </div>
 
@@ -229,8 +230,4 @@ export default function LoginPage() {
       </div>
     </main>
   );
-}
-
-function async(arg0: any) {
-    throw new Error("Function not implemented.");
 }
