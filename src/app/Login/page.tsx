@@ -153,6 +153,13 @@ export default function LoginPage() {
               </label>
             </div>
 
+            {/* Error Message */}
+            {error && (
+              <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-600">
+                {error}
+              </div>
+            )}
+
             {/* Login Button */}
             <button
               type="submit"
