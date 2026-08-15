@@ -1,5 +1,5 @@
-import LoginPage from "./Login/page";
+import LandingPage from "./LandingPage/page";
 
 export default function Home() {
-  return <LoginPage />;
+  return <LandingPage />;
 }
