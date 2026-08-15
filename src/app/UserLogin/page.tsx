@@ -7,7 +7,7 @@ import Link from "next/link";
 
 
 export default function LoginPage() {
-  const [showPassword, setShowPassword] = useState(false);  
+  const [showPassword, setShowPassword] = useState(false);
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -49,13 +49,7 @@ export default function LoginPage() {
     }else {
       setError("You are not authorized to access this page.");
     }
-
-
-    
   }
-
-
-    
 
   return (
     <main className="min-h-screen bg-[#f5f5f5] flex items-center justify-center px-4">
@@ -164,7 +158,6 @@ export default function LoginPage() {
               disabled={loading}
               className="h-12 w-full rounded-xl bg-black text-sm font-semibold text-white transition hover:bg-gray-800 active:scale-[0.99]"
             >
-              
               {loading ? "Signing in..." : "Sign in"}
             </button>
           </form>
