@@ -41,8 +41,6 @@ export default function CreateAccount() {
     };
 
     return (
-    <>
-    <>
   <div
     style={{
       minHeight: "100vh",
@@ -297,7 +295,5 @@ export default function CreateAccount() {
       </p>
     </div>
   </div>
-</>
-    </>
     );
 }
