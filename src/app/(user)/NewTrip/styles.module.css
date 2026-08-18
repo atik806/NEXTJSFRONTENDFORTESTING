@@ -1,0 +1,162 @@
+
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Card */
+
+.card {
+  width: 100%;
+  max-width: 550px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e0f2fe;
+  border-radius: 50%;
+
+  font-size: 28px;
+}
+
+.header h1 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 30px;
+}
+
+.header p {
+  margin: 10px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Form */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 13px 14px;
+  box-sizing: border-box;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+
+  background: #ffffff;
+  color: #1e293b;
+
+  font-size: 15px;
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.inputGroup input::placeholder {
+  color: #94a3b8;
+}
+
+.inputGroup input:focus {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.12);
+}
+
+/* Dates */
+
+.dateGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Button */
+
+.button {
+  width: 100%;
+  margin-top: 5px;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(2, 132, 199, 0.25);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .page {
+    padding: 20px 15px;
+  }
+
+  .card {
+    padding: 30px 20px;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .dateGrid {
+    grid-template-columns: 1fr;
+  }
+}
